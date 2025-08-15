@@ -39,10 +39,10 @@ const Home = () => {
         >
           عطر الشرق
         </motion.h1>
-        <motion.p className="text-4xl text-gray-700" variants={textVariants}>
+        <motion.p className="lg:text-4xl text-3xl text-gray-700" variants={textVariants}>
           عطر الجمال والفخامة
         </motion.p>
-        <motion.h5 className="text-3xl text-gray-700" variants={textVariants}>
+        <motion.h5 className="lg:text-3xl text-2xl text-gray-700" variants={textVariants}>
           كل ما يناسب ذوقك الرفيع
         </motion.h5>
 
